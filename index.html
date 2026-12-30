@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's For Dinner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🍴 What's For Dinner</h1>
+  <p>Your daily meal inspiration</p>
+</header>
+
+<main>
+  <div class="card">
+    <div class="photo">
+      <span id="emoji"></span>
+      <img id="image" alt="">
+      <div class="rating" id="rating"></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="info">
+      <span class="tag level" id="difficulty"></span>
+      <span class="tag" id="cuisine"></span>
+      <h2 id="name"></h2>
+      <p class="muted" id="description"></p>
+      <div id="warning" hidden>
+        <strong>⚠️ Extended Preparation Time</strong>
+        <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+      </div>
+      <nav>
+        <button data-tab="ingredients">Ingredients</button>
+        <button data-tab="instructions">Instructions</button>
+        <button data-tab="nutrition">Nutrition</button>
+        <button data-tab="tips">Chef's Tips</button>
+      </nav>
+      <ol id="content"></ol>
+      <button id="newMeal">Pick another meal</button>
+    </div>
+  </div>
+</main>
+
+<script src="meals.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
